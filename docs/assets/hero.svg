@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-label="Illustration: Devin the otter runs down three subway lanes, collecting ACU tokens and dodging AI Slop obstacles while the AI Slop Bot gives chase">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4FA3E8"/>
+      <stop offset="1" stop-color="#BFE3FF"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6b5a4a"/>
+      <stop offset="1" stop-color="#3a2f27"/>
+    </linearGradient>
+    <linearGradient id="wallL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#132438"/>
+      <stop offset="1" stop-color="#1d3550"/>
+    </linearGradient>
+    <linearGradient id="wallR" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#132438"/>
+      <stop offset="1" stop-color="#1d3550"/>
+    </linearGradient>
+    <radialGradient id="eye" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd0d0"/>
+      <stop offset="0.4" stop-color="#ff2b2b"/>
+      <stop offset="1" stop-color="#ff2b2b" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="stripes" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="16" height="16" fill="#ffffff"/>
+      <rect width="8" height="16" fill="#e23b3b"/>
+    </pattern>
+    <g id="token">
+      <circle r="13" fill="#FFD659" stroke="#c9961e" stroke-width="2.5"/>
+      <text y="4" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9" font-weight="900" fill="#7a5200">ACU</text>
+    </g>
+  </defs>
+
+  <!-- sky and horizon -->
+  <rect width="960" height="420" fill="url(#sky)"/>
+  <circle cx="690" cy="88" r="22" fill="#fff6d6" opacity="0.85"/>
+  <!-- side walls (graffiti-wall scenery) -->
+  <polygon points="0,90 400,150 60,420 0,420" fill="url(#wallL)"/>
+  <polygon points="960,90 560,150 900,420 960,420" fill="url(#wallR)"/>
+  <g font-family="Helvetica, Arial, sans-serif" font-weight="900" opacity="0.9">
+    <text x="70" y="235" font-size="30" fill="#FFA140" transform="skewY(9)">DEVIN</text>
+    <text x="790" y="330" font-size="26" fill="#66F2CC" transform="skewY(-9)">ACU</text>
+  </g>
+
+  <!-- ground and three lanes -->
+  <polygon points="400,150 560,150 900,420 60,420" fill="url(#ground)"/>
+  <g stroke="#9aa6b2" stroke-width="3" fill="none">
+    <line x1="412" y1="150" x2="110" y2="420"/><line x1="438" y1="150" x2="250" y2="420"/>
+    <line x1="467" y1="150" x2="410" y2="420"/><line x1="493" y1="150" x2="550" y2="420"/>
+    <line x1="522" y1="150" x2="710" y2="420"/><line x1="548" y1="150" x2="850" y2="420"/>
+  </g>
+  <!-- moving sleepers -->
+  <g stroke="#2a211b" stroke-width="7" stroke-dasharray="6 26" fill="none" opacity="0.85">
+    <line x1="425" y1="150" x2="180" y2="420"><animate attributeName="stroke-dashoffset" from="0" to="-32" dur="0.45s" repeatCount="indefinite"/></line>
+    <line x1="480" y1="150" x2="480" y2="420"><animate attributeName="stroke-dashoffset" from="0" to="-32" dur="0.45s" repeatCount="indefinite"/></line>
+    <line x1="535" y1="150" x2="780" y2="420"><animate attributeName="stroke-dashoffset" from="0" to="-32" dur="0.45s" repeatCount="indefinite"/></line>
+  </g>
+
+  <!-- ACU tokens streaming down the centre lane -->
+  <g>
+    <g><animateMotion path="M480,165 L480,420" dur="1.8s" repeatCount="indefinite" begin="0s"/>
+      <g><animateTransform attributeName="transform" type="scale" values="0.25;1.6" dur="1.8s" repeatCount="indefinite" begin="0s"/><use href="#token"/></g></g>
+    <g><animateMotion path="M480,165 L480,420" dur="1.8s" repeatCount="indefinite" begin="-0.6s"/>
+      <g><animateTransform attributeName="transform" type="scale" values="0.25;1.6" dur="1.8s" repeatCount="indefinite" begin="-0.6s"/><use href="#token"/></g></g>
+    <g><animateMotion path="M480,165 L480,420" dur="1.8s" repeatCount="indefinite" begin="-1.2s"/>
+      <g><animateTransform attributeName="transform" type="scale" values="0.25;1.6" dur="1.8s" repeatCount="indefinite" begin="-1.2s"/><use href="#token"/></g></g>
+  </g>
+
+  <!-- striped low barrier (jump) in the left lane -->
+  <g><animateMotion path="M425,160 L200,420" dur="6s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.5;0.6;1" keyPoints="0;0.8;1;1"/>
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.58;0.6;1" dur="6s" repeatCount="indefinite"/>
+    <g><animateTransform attributeName="transform" type="scale" values="0.2;1.24;1.5;1.5" keyTimes="0;0.5;0.6;1" dur="6s" repeatCount="indefinite"/>
+      <rect x="-50" y="-34" width="8" height="34" fill="#d9d9d9"/><rect x="42" y="-34" width="8" height="34" fill="#d9d9d9"/>
+      <rect x="-54" y="-40" width="108" height="18" rx="3" fill="url(#stripes)" stroke="#5c1414" stroke-width="2"/>
+    </g></g>
+
+  <!-- overhead AI SLOP sign (roll) in the right lane -->
+  <g><animateMotion path="M535,150 L760,400" dur="3s" begin="-1.5s" repeatCount="indefinite"/>
+    <g><animateTransform attributeName="transform" type="scale" values="0.2;1.5" dur="3s" begin="-1.5s" repeatCount="indefinite"/>
+      <rect x="-50" y="-90" width="6" height="90" fill="#8a8f96"/><rect x="44" y="-90" width="6" height="90" fill="#8a8f96"/>
+      <rect x="-58" y="-104" width="116" height="34" rx="5" fill="#2e8b3d" stroke="#0f3d18" stroke-width="2"/>
+      <text y="-80" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="900" fill="#ffffff">AI SLOP</text>
+    </g></g>
+
+  <!-- Devin the otter, seen from behind, changing lanes and jumping -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" dur="6s" repeatCount="indefinite"
+      keyTimes="0;0.2;0.27;0.45;0.5;0.56;0.7;0.77;1"
+      values="480,330; 480,330; 330,330; 330,330; 330,290; 330,330; 330,330; 480,330; 480,330"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0;0,-5;0,0" dur="0.3s" repeatCount="indefinite"/>
+      <ellipse cx="0" cy="58" rx="34" ry="8" fill="#000" opacity="0.25"/>
+      <path d="M8,30 Q40,40 34,6" stroke="#c86a1e" stroke-width="10" fill="none" stroke-linecap="round"/>
+      <ellipse cx="-12" cy="46" rx="9" ry="13" fill="#d97a26"/><ellipse cx="12" cy="46" rx="9" ry="13" fill="#d97a26"/>
+      <ellipse cx="0" cy="16" rx="27" ry="34" fill="#FFA140"/>
+      <circle cx="0" cy="-26" r="21" fill="#FFA140"/>
+      <circle cx="-17" cy="-41" r="6" fill="#d97a26"/><circle cx="17" cy="-41" r="6" fill="#d97a26"/>
+      <rect x="-24" y="-2" width="48" height="30" rx="4" fill="#c9d1da" stroke="#7d8894" stroke-width="2"/>
+      <circle cx="0" cy="13" r="7" fill="#09131F" opacity="0.75"/>
+    </g>
+  </g>
+
+  <!-- AI Slop Bot chaser, following behind -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" dur="6s" repeatCount="indefinite"
+      keyTimes="0;0.25;0.33;0.75;0.83;1"
+      values="610,365; 610,365; 470,365; 470,365; 610,365; 610,365"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0;0,4;0,0" dur="0.5s" repeatCount="indefinite"/>
+      <rect x="-46" y="-30" width="92" height="90" rx="6" fill="#737373" stroke="#4a4a4a" stroke-width="3"/>
+      <rect x="-34" y="-82" width="68" height="50" rx="6" fill="#737373" stroke="#4a4a4a" stroke-width="3"/>
+      <circle cx="0" cy="-58" r="22" fill="url(#eye)"><animate attributeName="r" values="18;24;18" dur="1s" repeatCount="indefinite"/></circle>
+      <circle cx="0" cy="-58" r="7" fill="#ff2b2b"/>
+      <text y="18" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="900" fill="#ff4a4a">SLOP</text>
+    </g>
+  </g>
+
+  <!-- HUD-style pills -->
+  <g font-family="Helvetica, Arial, sans-serif" font-weight="800">
+    <rect x="20" y="18" width="168" height="36" rx="18" fill="#09131F" opacity="0.88"/>
+    <circle cx="40" cy="36" r="9" fill="#FFD659" stroke="#c9961e" stroke-width="2"/>
+    <text x="58" y="42" font-size="16" fill="#FFD659">ACU Tokens</text>
+    <rect x="772" y="18" width="168" height="36" rx="18" fill="#09131F" opacity="0.88"/>
+    <text x="856" y="42" font-size="16" fill="#66F2CC" text-anchor="middle">SCORE</text>
+    <rect x="356" y="18" width="248" height="36" rx="18" fill="#FFA140"/>
+    <text x="480" y="42" font-size="17" fill="#09131F" text-anchor="middle">RUNNING FROM AI SLOP</text>
+  </g>
+  <text x="944" y="410" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#A6BDD6" opacity="0.9">illustration · not gameplay footage</text>
+</svg>
