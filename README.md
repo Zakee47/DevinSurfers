@@ -59,6 +59,7 @@ flowchart LR
       GS --> CH
       TM -->|"token · power-up · stumble · crash"| GS
     end
+    style LOOP fill:#eef5fc,stroke:#132438,color:#132438
 
     ST[("GameState<br/>score · tokens · missions<br/>UserDefaults")]:::state
     UI{{"SwiftUI<br/>Menu · HUD · Pause · Game over"}}:::output
