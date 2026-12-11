@@ -2,6 +2,8 @@
 
 <p align="center"><b>Running from AI Slop</b><br><sub>A 3D endless runner starring Devin the otter, built with SwiftUI and SceneKit.</sub></p>
 
+![Gameplay overview graphic: change lanes, dodge obstacles, and chase a high score](docs/readme/overview.jpg)
+
 ## ▍Play the run
 
 Swipe left or right to change lanes, up to jump, and down to roll. Pick up power-ups and use a hoverboard to shield yourself from one crash. Missions give you something to chase besides your high score.
